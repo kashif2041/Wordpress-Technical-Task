@@ -1,0 +1,35 @@
+/* Book Manager Plugin Styles */
+
+.book-list {
+    list-style: none;
+    padding: 0;
+}
+
+.book-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.book-list .book-meta {
+    color: #777;
+    font-size: 0.9em;
+}
+
+.book-request-info {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.book-request-btn {
+    background-color: #0073aa;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.book-request-btn:hover {
+    background-color: #005d87;
+}
